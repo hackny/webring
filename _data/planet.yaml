@@ -132,6 +132,18 @@
     description: hackNY's aim is to build a diverse and inclusive tech community to
       empower the next generation of responsible leaders in NYC.
   published_at: 2024-11-04 16:36
+- id: https://newsletter.hackny.org/archive/alumny-news-happy-holidays/
+  title: "[alumNY News]: Happy Holidays!"
+  url: https://newsletter.hackny.org/archive/alumny-news-happy-holidays/
+  fellow:
+    name: hackNY alumNY Update
+    year: 2010
+    url: https://newsletter.hackny.org
+    rss_url: https://newsletter.hackny.org/rss
+    emoji: "\U0001F5DE️"
+    description: hackNY's aim is to build a diverse and inclusive tech community to
+      empower the next generation of responsible leaders in NYC.
+  published_at: 2026-12-10 23:21
 - id: https://newsletter.hackny.org/archive/happy-thanksgiving-supporting-hackny/
   title: 'Happy Thanksgiving + Supporting hackNY! '
   url: https://newsletter.hackny.org/archive/happy-thanksgiving-supporting-hackny/
@@ -252,18 +264,6 @@
     description: hackNY's aim is to build a diverse and inclusive tech community to
       empower the next generation of responsible leaders in NYC.
   published_at: 2026-02-11 16:22
-- id: https://newsletter.hackny.org/archive/alumny-news-happy-new-year/
-  title: "[alumNY News]: Happy New Year!"
-  url: https://newsletter.hackny.org/archive/alumny-news-happy-new-year/
-  fellow:
-    name: hackNY alumNY Update
-    year: 2010
-    url: https://newsletter.hackny.org
-    rss_url: https://newsletter.hackny.org/rss
-    emoji: "\U0001F5DE️"
-    description: hackNY's aim is to build a diverse and inclusive tech community to
-      empower the next generation of responsible leaders in NYC.
-  published_at: 2026-01-09 18:25
 - id: https://www.vesto.me/2026/11/25/phases-are-awesome.html
   title: Phases are awesome
   url: https://www.vesto.me/2026/11/25/phases-are-awesome.html
