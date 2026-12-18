@@ -846,18 +846,6 @@
     description: A personal blog on my experience as a software engineer (mostly frontend),
       indie founder, and creative.
   published_at: 2025-01-22 00:00
-- id: https://saewitz.com/maybe-you-had-too-much-too-fast
-  title: Maybe You Had Too Much Too Fast
-  url: https://saewitz.com/maybe-you-had-too-much-too-fast
-  fellow:
-    name: Daniel Saewitz
-    year: 2012
-    url: https://saewitz.com
-    rss_url: https://saewitz.com/feed.xml
-    emoji: "\U0001F30E"
-    description: A personal blog on my experience as a software engineer (mostly frontend),
-      indie founder, and creative.
-  published_at: 2025-01-22 00:00
 - id: https://saewitz.com/the-mental-model-of-server-components
   title: The Mental Model of Server Components
   url: https://saewitz.com/the-mental-model-of-server-components
