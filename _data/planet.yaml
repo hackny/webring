@@ -650,6 +650,16 @@
     description: A personal blog mostly about programming, sometimes about tattoos
       or music.
   published_at: 2022-04-20 05:39
+- id: https://blog.vinaybhaip.com/2026/12/19/embedding-yourself
+  title: Embedding Yourself in the World Around You
+  url: https://blog.vinaybhaip.com/2026/12/19/embedding-yourself
+  fellow:
+    name: Vinay Bhaip
+    year: 2021
+    url: http://vinaybhaip.com
+    rss_url: https://vinaybhaip.com/blog/feed.xml
+    emoji: "\U0001F680"
+  published_at: 2026-12-19 00:00
 - id: https://blog.vinaybhaip.com/2026/12/09/letterloop-wrapped
   title: Letterloop Wrapped
   url: https://blog.vinaybhaip.com/2026/12/09/letterloop-wrapped
@@ -740,16 +750,6 @@
     rss_url: https://vinaybhaip.com/blog/feed.xml
     emoji: "\U0001F680"
   published_at: 2026-01-04 00:00
-- id: https://blog.vinaybhaip.com/2025/11/30/on-advice
-  title: On Advice
-  url: https://blog.vinaybhaip.com/2025/11/30/on-advice
-  fellow:
-    name: Vinay Bhaip
-    year: 2021
-    url: http://vinaybhaip.com
-    rss_url: https://vinaybhaip.com/blog/feed.xml
-    emoji: "\U0001F680"
-  published_at: 2025-11-30 00:00
 - id: https://relisten.net/blog/welcome-to-the-relisten-blog
   title: Welcome to the Relisten Blog
   url: https://relisten.net/blog/welcome-to-the-relisten-blog
