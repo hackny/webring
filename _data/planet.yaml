@@ -398,3 +398,750 @@
     url: https://www.rayberger.org/
     emoji: "\U0001F354"
   published_at: 2025-04-07 06:13
+- id: https://ehicouldeat.com/posts/2024-02-25-post
+  title: a busy february.
+  url: https://ehicouldeat.com/posts/2024-02-25-post
+  fellow:
+    name: Jacob Aronoff
+    year: 2017
+    url: https://ehicouldeat.com/
+    rss_url: https://ehicouldeat.com/feed.xml
+    emoji: "\U0001F96A"
+    description: Food blog where I talk about all the things I cook and eat. Tech
+      blog with some random content at https://jaronoff.com/
+  published_at: 2024-02-26 01:41
+- id: https://ehicouldeat.com/posts/2024-02-01-post
+  title: Pizza night, Pierogi night, and uh soup.
+  url: https://ehicouldeat.com/posts/2024-02-01-post
+  fellow:
+    name: Jacob Aronoff
+    year: 2017
+    url: https://ehicouldeat.com/
+    rss_url: https://ehicouldeat.com/feed.xml
+    emoji: "\U0001F96A"
+    description: Food blog where I talk about all the things I cook and eat. Tech
+      blog with some random content at https://jaronoff.com/
+  published_at: 2024-02-02 03:53
+- id: https://ehicouldeat.com/posts/2024-01-28-post
+  title: Pasta, Sauce, and Soup
+  url: https://ehicouldeat.com/posts/2024-01-28-post
+  fellow:
+    name: Jacob Aronoff
+    year: 2017
+    url: https://ehicouldeat.com/
+    rss_url: https://ehicouldeat.com/feed.xml
+    emoji: "\U0001F96A"
+    description: Food blog where I talk about all the things I cook and eat. Tech
+      blog with some random content at https://jaronoff.com/
+  published_at: 2024-01-29 03:10
+- id: https://ehicouldeat.com/posts/2024-01-18-post
+  title: 'Week #3 of veganuary'
+  url: https://ehicouldeat.com/posts/2024-01-18-post
+  fellow:
+    name: Jacob Aronoff
+    year: 2017
+    url: https://ehicouldeat.com/
+    rss_url: https://ehicouldeat.com/feed.xml
+    emoji: "\U0001F96A"
+    description: Food blog where I talk about all the things I cook and eat. Tech
+      blog with some random content at https://jaronoff.com/
+  published_at: 2024-01-19 01:35
+- id: https://ehicouldeat.com/posts/2024-01-13-post
+  title: 'Week #2 of Veganuary'
+  url: https://ehicouldeat.com/posts/2024-01-13-post
+  fellow:
+    name: Jacob Aronoff
+    year: 2017
+    url: https://ehicouldeat.com/
+    rss_url: https://ehicouldeat.com/feed.xml
+    emoji: "\U0001F96A"
+    description: Food blog where I talk about all the things I cook and eat. Tech
+      blog with some random content at https://jaronoff.com/
+  published_at: 2024-01-14 04:10
+- id: https://ehicouldeat.com/posts/2024-01-04-post
+  title: Sauteed Beans, Crispy Rice, Cauliflower Mole Paratha Tacos
+  url: https://ehicouldeat.com/posts/2024-01-04-post
+  fellow:
+    name: Jacob Aronoff
+    year: 2017
+    url: https://ehicouldeat.com/
+    rss_url: https://ehicouldeat.com/feed.xml
+    emoji: "\U0001F96A"
+    description: Food blog where I talk about all the things I cook and eat. Tech
+      blog with some random content at https://jaronoff.com/
+  published_at: 2024-01-05 02:46
+- id: https://ehicouldeat.com/posts/2024-01-01-first-vegan-meal
+  title: The start of veganuary
+  url: https://ehicouldeat.com/posts/2024-01-01-first-vegan-meal
+  fellow:
+    name: Jacob Aronoff
+    year: 2017
+    url: https://ehicouldeat.com/
+    rss_url: https://ehicouldeat.com/feed.xml
+    emoji: "\U0001F96A"
+    description: Food blog where I talk about all the things I cook and eat. Tech
+      blog with some random content at https://jaronoff.com/
+  published_at: 2024-01-01 12:12
+- id: https://ehicouldeat.com/posts/2023-12-31-new-years-meals
+  title: New Years Meals
+  url: https://ehicouldeat.com/posts/2023-12-31-new-years-meals
+  fellow:
+    name: Jacob Aronoff
+    year: 2017
+    url: https://ehicouldeat.com/
+    rss_url: https://ehicouldeat.com/feed.xml
+    emoji: "\U0001F96A"
+    description: Food blog where I talk about all the things I cook and eat. Tech
+      blog with some random content at https://jaronoff.com/
+  published_at: 2023-12-31 12:12
+- id: https://ehicouldeat.com/posts/2023-12-19-random-things
+  title: Random things I cooked today
+  url: https://ehicouldeat.com/posts/2023-12-19-random-things
+  fellow:
+    name: Jacob Aronoff
+    year: 2017
+    url: https://ehicouldeat.com/
+    rss_url: https://ehicouldeat.com/feed.xml
+    emoji: "\U0001F96A"
+    description: Food blog where I talk about all the things I cook and eat. Tech
+      blog with some random content at https://jaronoff.com/
+  published_at: 2023-12-19 12:12
+- id: https://ehicouldeat.com/posts/blog-update
+  title: Back to it!
+  url: https://ehicouldeat.com/posts/blog-update
+  fellow:
+    name: Jacob Aronoff
+    year: 2017
+    url: https://ehicouldeat.com/
+    rss_url: https://ehicouldeat.com/feed.xml
+    emoji: "\U0001F96A"
+    description: Food blog where I talk about all the things I cook and eat. Tech
+      blog with some random content at https://jaronoff.com/
+  published_at: 2023-12-18 12:12
+- id: 6956f6bc3298917e4d572530
+  title: Dynamic Gmail Signatures With NGINX
+  url: https://brodan.biz/blog/dynamic-gmail-signatures/
+  fellow:
+    name: Chris Hranj
+    year: 2016
+    url: https://brodan.biz
+    rss_url: https://brodan.biz/blog/rss/
+    emoji: "\U0001F327️"
+    description: A personal blog mostly about programming, sometimes about tattoos
+      or music.
+  published_at: 2026-01-06 05:20
+- id: 6956f6bc3298917e4d57252e
+  title: Leveling Up with Adobe Illustrator
+  url: https://brodan.biz/blog/leveling-up-adobe-illustrator/
+  fellow:
+    name: Chris Hranj
+    year: 2016
+    url: https://brodan.biz
+    rss_url: https://brodan.biz/blog/rss/
+    emoji: "\U0001F327️"
+    description: A personal blog mostly about programming, sometimes about tattoos
+      or music.
+  published_at: 2024-08-30 03:50
+- id: 6956f6bc3298917e4d57252d
+  title: Personal Site Redesign
+  url: https://brodan.biz/blog/personal-site-redesign/
+  fellow:
+    name: Chris Hranj
+    year: 2016
+    url: https://brodan.biz
+    rss_url: https://brodan.biz/blog/rss/
+    emoji: "\U0001F327️"
+    description: A personal blog mostly about programming, sometimes about tattoos
+      or music.
+  published_at: 2024-07-12 03:29
+- id: 6956f6bc3298917e4d57252c
+  title: 'Quick Read: How to Set a Default Container in a Kubernetes Manifest'
+  url: https://brodan.biz/blog/kubernetes-setting-a-default-container/
+  fellow:
+    name: Chris Hranj
+    year: 2016
+    url: https://brodan.biz
+    rss_url: https://brodan.biz/blog/rss/
+    emoji: "\U0001F327️"
+    description: A personal blog mostly about programming, sometimes about tattoos
+      or music.
+  published_at: 2024-04-22 13:02
+- id: 6956f6bc3298917e4d57252b
+  title: 'Quick Read: Improving Build Times with Docker + Python'
+  url: https://brodan.biz/blog/improving-build-times-with-docker-python/
+  fellow:
+    name: Chris Hranj
+    year: 2016
+    url: https://brodan.biz
+    rss_url: https://brodan.biz/blog/rss/
+    emoji: "\U0001F327️"
+    description: A personal blog mostly about programming, sometimes about tattoos
+      or music.
+  published_at: 2024-04-07 06:00
+- id: 6956f6bc3298917e4d572528
+  title: A Visual Guide to Flipper Zero GUI Modules
+  url: https://brodan.biz/blog/a-visual-guide-to-flipper-zero-gui-components/
+  fellow:
+    name: Chris Hranj
+    year: 2016
+    url: https://brodan.biz
+    rss_url: https://brodan.biz/blog/rss/
+    emoji: "\U0001F327️"
+    description: A personal blog mostly about programming, sometimes about tattoos
+      or music.
+  published_at: 2023-04-25 20:45
+- id: 6956f6bc3298917e4d572524
+  title: Brodan's Tattoo Bucket List
+  url: https://brodan.biz/blog/brodans-tattoo-bucket-list/
+  fellow:
+    name: Chris Hranj
+    year: 2016
+    url: https://brodan.biz
+    rss_url: https://brodan.biz/blog/rss/
+    emoji: "\U0001F327️"
+    description: A personal blog mostly about programming, sometimes about tattoos
+      or music.
+  published_at: 2023-03-13 05:43
+- id: 6956f6bc3298917e4d572526
+  title: 'Learning NFT Provenance by Example: Investigation Follow-Up'
+  url: https://brodan.biz/blog/learning-nft-provenance-by-example-investigation-follow-up/
+  fellow:
+    name: Chris Hranj
+    year: 2016
+    url: https://brodan.biz
+    rss_url: https://brodan.biz/blog/rss/
+    emoji: "\U0001F327️"
+    description: A personal blog mostly about programming, sometimes about tattoos
+      or music.
+  published_at: 2023-01-09 00:40
+- id: 6956f6bc3298917e4d572521
+  title: Dynamic Aspect Ratio Detection With FFmpeg
+  url: https://brodan.biz/blog/dynamic-aspect-ratio-detection-with-ffmpeg/
+  fellow:
+    name: Chris Hranj
+    year: 2016
+    url: https://brodan.biz
+    rss_url: https://brodan.biz/blog/rss/
+    emoji: "\U0001F327️"
+    description: A personal blog mostly about programming, sometimes about tattoos
+      or music.
+  published_at: 2022-06-09 22:22
+- id: 6956f6bc3298917e4d572520
+  title: How to Run a Private (Local) Ethereum Network with Go Ethereum
+  url: https://brodan.biz/blog/how-to-run-a-private-local-ethereum-network-with-geth/
+  fellow:
+    name: Chris Hranj
+    year: 2016
+    url: https://brodan.biz
+    rss_url: https://brodan.biz/blog/rss/
+    emoji: "\U0001F327️"
+    description: A personal blog mostly about programming, sometimes about tattoos
+      or music.
+  published_at: 2022-05-17 18:16
+- id: 6956f6bc3298917e4d57251f
+  title: 'Learning NFT Generation By Example: An Open-Source Success Story'
+  url: https://brodan.biz/blog/learning-nft-generation-by-example/
+  fellow:
+    name: Chris Hranj
+    year: 2016
+    url: https://brodan.biz
+    rss_url: https://brodan.biz/blog/rss/
+    emoji: "\U0001F327️"
+    description: A personal blog mostly about programming, sometimes about tattoos
+      or music.
+  published_at: 2022-04-20 05:39
+- id: https://blog.vinaybhaip.com/2026/12/19/embedding-yourself
+  title: Embedding Yourself in the World Around You
+  url: https://blog.vinaybhaip.com/2026/12/19/embedding-yourself
+  fellow:
+    name: Vinay Bhaip
+    year: 2021
+    url: http://vinaybhaip.com
+    rss_url: https://vinaybhaip.com/blog/feed.xml
+    emoji: "\U0001F680"
+  published_at: 2026-12-19 00:00
+- id: https://blog.vinaybhaip.com/2026/12/09/letterloop-wrapped
+  title: Letterloop Wrapped
+  url: https://blog.vinaybhaip.com/2026/12/09/letterloop-wrapped
+  fellow:
+    name: Vinay Bhaip
+    year: 2021
+    url: http://vinaybhaip.com
+    rss_url: https://vinaybhaip.com/blog/feed.xml
+    emoji: "\U0001F680"
+  published_at: 2026-12-09 00:00
+- id: https://blog.vinaybhaip.com/2026/11/29/complaining-less
+  title: Complaining Less
+  url: https://blog.vinaybhaip.com/2026/11/29/complaining-less
+  fellow:
+    name: Vinay Bhaip
+    year: 2021
+    url: http://vinaybhaip.com
+    rss_url: https://vinaybhaip.com/blog/feed.xml
+    emoji: "\U0001F680"
+  published_at: 2026-11-29 00:00
+- id: https://blog.vinaybhaip.com/2026/10/14/weight-of-opportunity
+  title: The Weight of Opportunity
+  url: https://blog.vinaybhaip.com/2026/10/14/weight-of-opportunity
+  fellow:
+    name: Vinay Bhaip
+    year: 2021
+    url: http://vinaybhaip.com
+    rss_url: https://vinaybhaip.com/blog/feed.xml
+    emoji: "\U0001F680"
+  published_at: 2026-10-14 00:00
+- id: https://blog.vinaybhaip.com/2026/09/29/time-boxing
+  title: Timeboxing
+  url: https://blog.vinaybhaip.com/2026/09/29/time-boxing
+  fellow:
+    name: Vinay Bhaip
+    year: 2021
+    url: http://vinaybhaip.com
+    rss_url: https://vinaybhaip.com/blog/feed.xml
+    emoji: "\U0001F680"
+  published_at: 2026-09-29 00:00
+- id: https://blog.vinaybhaip.com/2026/07/03/growth-as-gradient-descent
+  title: Growth as Gradient Descent
+  url: https://blog.vinaybhaip.com/2026/07/03/growth-as-gradient-descent
+  fellow:
+    name: Vinay Bhaip
+    year: 2021
+    url: http://vinaybhaip.com
+    rss_url: https://vinaybhaip.com/blog/feed.xml
+    emoji: "\U0001F680"
+  published_at: 2026-07-03 00:00
+- id: https://blog.vinaybhaip.com/2026/05/30/ship-of-theseus
+  title: Ship of Theseus
+  url: https://blog.vinaybhaip.com/2026/05/30/ship-of-theseus
+  fellow:
+    name: Vinay Bhaip
+    year: 2021
+    url: http://vinaybhaip.com
+    rss_url: https://vinaybhaip.com/blog/feed.xml
+    emoji: "\U0001F680"
+  published_at: 2026-05-30 00:00
+- id: https://blog.vinaybhaip.com/2026/03/19/year-of-whoop
+  title: A Year of Whoop
+  url: https://blog.vinaybhaip.com/2026/03/19/year-of-whoop
+  fellow:
+    name: Vinay Bhaip
+    year: 2021
+    url: http://vinaybhaip.com
+    rss_url: https://vinaybhaip.com/blog/feed.xml
+    emoji: "\U0001F680"
+  published_at: 2026-03-19 00:00
+- id: https://blog.vinaybhaip.com/2026/03/15/inconveniencing-others
+  title: Inconveniencing Others
+  url: https://blog.vinaybhaip.com/2026/03/15/inconveniencing-others
+  fellow:
+    name: Vinay Bhaip
+    year: 2021
+    url: http://vinaybhaip.com
+    rss_url: https://vinaybhaip.com/blog/feed.xml
+    emoji: "\U0001F680"
+  published_at: 2026-03-15 00:00
+- id: https://blog.vinaybhaip.com/2026/01/04/lossless-experience-transfers
+  title: A Lossless Transfer of Experiences
+  url: https://blog.vinaybhaip.com/2026/01/04/lossless-experience-transfers
+  fellow:
+    name: Vinay Bhaip
+    year: 2021
+    url: http://vinaybhaip.com
+    rss_url: https://vinaybhaip.com/blog/feed.xml
+    emoji: "\U0001F680"
+  published_at: 2026-01-04 00:00
+- id: https://relisten.net/blog/welcome-to-the-relisten-blog
+  title: Welcome to the Relisten Blog
+  url: https://relisten.net/blog/welcome-to-the-relisten-blog
+  fellow:
+    name: Daniel Saewitz
+    year: 2012
+    url: https://saewitz.com
+    rss_url: https://saewitz.com/feed.xml
+    emoji: "\U0001F30E"
+    description: A personal blog on my experience as a software engineer (mostly frontend),
+      indie founder, and creative.
+  published_at: 2026-11-04 00:00
+- id: https://saewitz.com/tests-are-the-new-moat
+  title: Tests Are The New Moat
+  url: https://saewitz.com/tests-are-the-new-moat
+  fellow:
+    name: Daniel Saewitz
+    year: 2012
+    url: https://saewitz.com
+    rss_url: https://saewitz.com/feed.xml
+    emoji: "\U0001F30E"
+    description: A personal blog on my experience as a software engineer (mostly frontend),
+      indie founder, and creative.
+  published_at: 2026-02-24 00:00
+- id: https://saewitz.com/turning-your-robot-vacuum-into-a-mesh-vpn
+  title: Turning Your Robot Vacuum Into a Mesh VPN
+  url: https://saewitz.com/turning-your-robot-vacuum-into-a-mesh-vpn
+  fellow:
+    name: Daniel Saewitz
+    year: 2012
+    url: https://saewitz.com
+    rss_url: https://saewitz.com/feed.xml
+    emoji: "\U0001F30E"
+    description: A personal blog on my experience as a software engineer (mostly frontend),
+      indie founder, and creative.
+  published_at: 2026-02-16 00:00
+- id: https://saewitz.com/coding-is-changed-forever
+  title: Coding Is Changed Forever
+  url: https://saewitz.com/coding-is-changed-forever
+  fellow:
+    name: Daniel Saewitz
+    year: 2012
+    url: https://saewitz.com
+    rss_url: https://saewitz.com/feed.xml
+    emoji: "\U0001F30E"
+    description: A personal blog on my experience as a software engineer (mostly frontend),
+      indie founder, and creative.
+  published_at: 2025-07-22 00:00
+- id: https://saewitz.com/code-lifecycles
+  title: Code Lifecycles
+  url: https://saewitz.com/code-lifecycles
+  fellow:
+    name: Daniel Saewitz
+    year: 2012
+    url: https://saewitz.com
+    rss_url: https://saewitz.com/feed.xml
+    emoji: "\U0001F30E"
+    description: A personal blog on my experience as a software engineer (mostly frontend),
+      indie founder, and creative.
+  published_at: 2025-05-06 00:00
+- id: https://saewitz.com/server-components-give-you-optionality
+  title: Server Components Give You Optionality
+  url: https://saewitz.com/server-components-give-you-optionality
+  fellow:
+    name: Daniel Saewitz
+    year: 2012
+    url: https://saewitz.com
+    rss_url: https://saewitz.com/feed.xml
+    emoji: "\U0001F30E"
+    description: A personal blog on my experience as a software engineer (mostly frontend),
+      indie founder, and creative.
+  published_at: 2025-04-30 00:00
+- id: https://saewitz.com/abusing-rscs-cache-for-blog-footnotes
+  title: Abusing RSC's Cache For Blog Footnotes
+  url: https://saewitz.com/abusing-rscs-cache-for-blog-footnotes
+  fellow:
+    name: Daniel Saewitz
+    year: 2012
+    url: https://saewitz.com
+    rss_url: https://saewitz.com/feed.xml
+    emoji: "\U0001F30E"
+    description: A personal blog on my experience as a software engineer (mostly frontend),
+      indie founder, and creative.
+  published_at: 2025-03-08 00:00
+- id: https://saewitz.com/lessons-on-creative-work
+  title: Lessons on Creative Work
+  url: https://saewitz.com/lessons-on-creative-work
+  fellow:
+    name: Daniel Saewitz
+    year: 2012
+    url: https://saewitz.com
+    rss_url: https://saewitz.com/feed.xml
+    emoji: "\U0001F30E"
+    description: A personal blog on my experience as a software engineer (mostly frontend),
+      indie founder, and creative.
+  published_at: 2025-01-22 00:00
+- id: https://saewitz.com/the-mental-model-of-server-components
+  title: The Mental Model of Server Components
+  url: https://saewitz.com/the-mental-model-of-server-components
+  fellow:
+    name: Daniel Saewitz
+    year: 2012
+    url: https://saewitz.com
+    rss_url: https://saewitz.com/feed.xml
+    emoji: "\U0001F30E"
+    description: A personal blog on my experience as a software engineer (mostly frontend),
+      indie founder, and creative.
+  published_at: 2024-12-04 00:00
+- id: https://saewitz.com/this-just-might-work
+  title: This Just Might Work
+  url: https://saewitz.com/this-just-might-work
+  fellow:
+    name: Daniel Saewitz
+    year: 2012
+    url: https://saewitz.com
+    rss_url: https://saewitz.com/feed.xml
+    emoji: "\U0001F30E"
+    description: A personal blog on my experience as a software engineer (mostly frontend),
+      indie founder, and creative.
+  published_at: 2024-10-23 00:00
+- id: https://exch.gr/music/show-documentary-screening-the-fricatives-house-of-abundance-2026-12-05/
+  title: 'Show + Documentary Screening: The Fricatives @ House of Abundance 2026-12-05'
+  url: https://exch.gr/music/show-documentary-screening-the-fricatives-house-of-abundance-2026-12-05/
+  fellow:
+    name: Elle Mundy
+    year: 2013
+    url: https://exch.gr/
+    rss_url: https://exch.gr/feed.xml
+    emoji: "\U0001F375"
+    description: 'Process Things: Elle Mundy''s music, photography, poetry, code,
+      etc.'
+  published_at: 2026-11-23 23:00
+- id: https://exch.gr/essays/you-can-see-everything-a-review/
+  title: 'You Can See Everything: A Review'
+  url: https://exch.gr/essays/you-can-see-everything-a-review/
+  fellow:
+    name: Elle Mundy
+    year: 2013
+    url: https://exch.gr/
+    rss_url: https://exch.gr/feed.xml
+    emoji: "\U0001F375"
+    description: 'Process Things: Elle Mundy''s music, photography, poetry, code,
+      etc.'
+  published_at: 2026-10-19 18:25
+- id: https://exch.gr/photography/halloween-acclamation-2026/
+  title: Halloween Acclamation 2026
+  url: https://exch.gr/photography/halloween-acclamation-2026/
+  fellow:
+    name: Elle Mundy
+    year: 2013
+    url: https://exch.gr/
+    rss_url: https://exch.gr/feed.xml
+    emoji: "\U0001F375"
+    description: 'Process Things: Elle Mundy''s music, photography, poetry, code,
+      etc.'
+  published_at: 2026-10-16 21:00
+- id: https://exch.gr/music/show-the-fricatives-house-of-abundance-2026-10-10/
+  title: 'Show: The Fricatives @ House of Abundance 2026-10-10'
+  url: https://exch.gr/music/show-the-fricatives-house-of-abundance-2026-10-10/
+  fellow:
+    name: Elle Mundy
+    year: 2013
+    url: https://exch.gr/
+    rss_url: https://exch.gr/feed.xml
+    emoji: "\U0001F375"
+    description: 'Process Things: Elle Mundy''s music, photography, poetry, code,
+      etc.'
+  published_at: 2026-09-30 21:53
+- id: https://exch.gr/photography/against-tech-oligarchy-book-launch-yu-and-me-books/
+  title: '"Against Tech Oligarchy" Book Launch @ Yu & Me Books'
+  url: https://exch.gr/photography/against-tech-oligarchy-book-launch-yu-and-me-books/
+  fellow:
+    name: Elle Mundy
+    year: 2013
+    url: https://exch.gr/
+    rss_url: https://exch.gr/feed.xml
+    emoji: "\U0001F375"
+    description: 'Process Things: Elle Mundy''s music, photography, poetry, code,
+      etc.'
+  published_at: 2026-09-20 23:06
+- id: https://exch.gr/poetry/the-way-in/
+  title: the way in
+  url: https://exch.gr/poetry/the-way-in/
+  fellow:
+    name: Elle Mundy
+    year: 2013
+    url: https://exch.gr/
+    rss_url: https://exch.gr/feed.xml
+    emoji: "\U0001F375"
+    description: 'Process Things: Elle Mundy''s music, photography, poetry, code,
+      etc.'
+  published_at: 2026-09-14 21:32
+- id: https://exch.gr/photography/st-james-pl-block-party-july-2026/
+  title: St. James Pl. Block Party, July 2026
+  url: https://exch.gr/photography/st-james-pl-block-party-july-2026/
+  fellow:
+    name: Elle Mundy
+    year: 2013
+    url: https://exch.gr/
+    rss_url: https://exch.gr/feed.xml
+    emoji: "\U0001F375"
+    description: 'Process Things: Elle Mundy''s music, photography, poetry, code,
+      etc.'
+  published_at: 2026-09-10 21:30
+- id: https://exch.gr/music/the-fricatives-house-of-abundance-2026-04-18-video-and-photos/
+  title: 'The Fricatives @ House of Abundance 2026-04-18: Video and Photos'
+  url: https://exch.gr/music/the-fricatives-house-of-abundance-2026-04-18-video-and-photos/
+  fellow:
+    name: Elle Mundy
+    year: 2013
+    url: https://exch.gr/
+    rss_url: https://exch.gr/feed.xml
+    emoji: "\U0001F375"
+    description: 'Process Things: Elle Mundy''s music, photography, poetry, code,
+      etc.'
+  published_at: 2026-05-25 16:07
+- id: https://exch.gr/music/recap-the-fricatives-at-house-of-abundance-10th-anniversary-2026-04-18/
+  title: 'Recap: The Fricatives @ House of Abundance 10th Anniversary 2026-04-18'
+  url: https://exch.gr/music/recap-the-fricatives-at-house-of-abundance-10th-anniversary-2026-04-18/
+  fellow:
+    name: Elle Mundy
+    year: 2013
+    url: https://exch.gr/
+    rss_url: https://exch.gr/feed.xml
+    emoji: "\U0001F375"
+    description: 'Process Things: Elle Mundy''s music, photography, poetry, code,
+      etc.'
+  published_at: 2026-05-21 20:41
+- id: https://exch.gr/photography/branch-brook-park-cherry-blossom-festival-2026/
+  title: Branch Brook Park Cherry Blossom Festival 2026
+  url: https://exch.gr/photography/branch-brook-park-cherry-blossom-festival-2026/
+  fellow:
+    name: Elle Mundy
+    year: 2013
+    url: https://exch.gr/
+    rss_url: https://exch.gr/feed.xml
+    emoji: "\U0001F375"
+    description: 'Process Things: Elle Mundy''s music, photography, poetry, code,
+      etc.'
+  published_at: 2026-04-12 18:46
+- id: https://exch.gr/poetry/silencio/
+  title: silencio
+  url: https://exch.gr/poetry/silencio/
+  fellow:
+    name: Elle Mundy
+    year: 2013
+    url: https://exch.gr/
+    rss_url: https://exch.gr/feed.xml
+    emoji: "\U0001F375"
+    description: 'Process Things: Elle Mundy''s music, photography, poetry, code,
+      etc.'
+  published_at: 2026-04-01 02:09
+- id: tag:joseph-long.com,2025-06-18:/writing/image-transformation-from-scratch/
+  title: Image transformation and interpolation from scratch
+  url: https://joseph-long.com/writing/image-transformation-from-scratch/
+  fellow:
+    name: Joseph Long
+    year: 2013
+    url: https://joseph-long.com/
+    image: https://joseph-long.com/theme/css/headshot.png
+    rss_url: https://joseph-long.com/feeds/all.atom.xml
+    emoji: "\U0001F52D"
+    description: A mix of astronomy / research computing writing and some computer
+      nonsense
+  published_at: 2025-06-18 00:00
+- id: tag:joseph-long.com,2025-01-07:/writing/bicubic-bake-off/
+  title: 'Bicubic bake-off: comparing scikit-image, OpenCV, scipy.ndimage, and scipy.interpolate'
+  url: https://joseph-long.com/writing/bicubic-bake-off/
+  fellow:
+    name: Joseph Long
+    year: 2013
+    url: https://joseph-long.com/
+    image: https://joseph-long.com/theme/css/headshot.png
+    rss_url: https://joseph-long.com/feeds/all.atom.xml
+    emoji: "\U0001F52D"
+    description: A mix of astronomy / research computing writing and some computer
+      nonsense
+  published_at: 2025-01-07 00:00
+- id: tag:joseph-long.com,2024-07-25:/writing/high-contrast-imaging-figures/
+  title: A small collection of exoplanet detection illustrations
+  url: https://joseph-long.com/writing/high-contrast-imaging-figures/
+  fellow:
+    name: Joseph Long
+    year: 2013
+    url: https://joseph-long.com/
+    image: https://joseph-long.com/theme/css/headshot.png
+    rss_url: https://joseph-long.com/feeds/all.atom.xml
+    emoji: "\U0001F52D"
+    description: A mix of astronomy / research computing writing and some computer
+      nonsense
+  published_at: 2024-07-25 00:00
+- id: tag:joseph-long.com,2021-11-20:/writing/ds9-double-click/
+  title: Launching CLI apps from the macOS GUI
+  url: https://joseph-long.com/writing/ds9-double-click/
+  fellow:
+    name: Joseph Long
+    year: 2013
+    url: https://joseph-long.com/
+    image: https://joseph-long.com/theme/css/headshot.png
+    rss_url: https://joseph-long.com/feeds/all.atom.xml
+    emoji: "\U0001F52D"
+    description: A mix of astronomy / research computing writing and some computer
+      nonsense
+  published_at: 2021-11-20 00:00
+- id: tag:joseph-long.com,2020-09-28:/writing/klip-in-numpy/
+  title: Finding a planet by subtracting starlight
+  url: https://joseph-long.com/writing/klip-in-numpy/
+  fellow:
+    name: Joseph Long
+    year: 2013
+    url: https://joseph-long.com/
+    image: https://joseph-long.com/theme/css/headshot.png
+    rss_url: https://joseph-long.com/feeds/all.atom.xml
+    emoji: "\U0001F52D"
+    description: A mix of astronomy / research computing writing and some computer
+      nonsense
+  published_at: 2020-09-28 00:00
+- id: tag:joseph-long.com,2019-11-04:/writing/moving-polygons-around-the-sky/
+  title: Moving polygons around the sky
+  url: https://joseph-long.com/writing/moving-polygons-around-the-sky/
+  fellow:
+    name: Joseph Long
+    year: 2013
+    url: https://joseph-long.com/
+    image: https://joseph-long.com/theme/css/headshot.png
+    rss_url: https://joseph-long.com/feeds/all.atom.xml
+    emoji: "\U0001F52D"
+    description: A mix of astronomy / research computing writing and some computer
+      nonsense
+  published_at: 2019-11-04 00:00
+- id: tag:joseph-long.com,2019-08-10:/writing/chromebook-linux-adventure/
+  title: The year of Linux on the laptop
+  url: https://joseph-long.com/writing/chromebook-linux-adventure/
+  fellow:
+    name: Joseph Long
+    year: 2013
+    url: https://joseph-long.com/
+    image: https://joseph-long.com/theme/css/headshot.png
+    rss_url: https://joseph-long.com/feeds/all.atom.xml
+    emoji: "\U0001F52D"
+    description: A mix of astronomy / research computing writing and some computer
+      nonsense
+  published_at: 2019-08-10 00:00
+- id: tag:joseph-long.com,2019-06-24:/writing/linuxbrew-with-ancient-git/
+  title: Installing Linuxbrew on CentOS 6 despite its ancient version of git
+  url: https://joseph-long.com/writing/linuxbrew-with-ancient-git/
+  fellow:
+    name: Joseph Long
+    year: 2013
+    url: https://joseph-long.com/
+    image: https://joseph-long.com/theme/css/headshot.png
+    rss_url: https://joseph-long.com/feeds/all.atom.xml
+    emoji: "\U0001F52D"
+    description: A mix of astronomy / research computing writing and some computer
+      nonsense
+  published_at: 2019-06-24 00:00
+- id: tag:joseph-long.com,2019-06-24:/writing/website-analytics-with-nixos/
+  title: Enabling self-hosted website analytics with NixOS
+  url: https://joseph-long.com/writing/website-analytics-with-nixos/
+  fellow:
+    name: Joseph Long
+    year: 2013
+    url: https://joseph-long.com/
+    image: https://joseph-long.com/theme/css/headshot.png
+    rss_url: https://joseph-long.com/feeds/all.atom.xml
+    emoji: "\U0001F52D"
+    description: A mix of astronomy / research computing writing and some computer
+      nonsense
+  published_at: 2019-06-24 00:00
+- id: tag:joseph-long.com,2018-11-12:/writing/high-contrast-imaging-in-plain-english/
+  title: High contrast imaging in plain English
+  url: https://joseph-long.com/writing/high-contrast-imaging-in-plain-english/
+  fellow:
+    name: Joseph Long
+    year: 2013
+    url: https://joseph-long.com/
+    image: https://joseph-long.com/theme/css/headshot.png
+    rss_url: https://joseph-long.com/feeds/all.atom.xml
+    emoji: "\U0001F52D"
+    description: A mix of astronomy / research computing writing and some computer
+      nonsense
+  published_at: 2018-11-12 00:00
+- id: tag:joseph-long.com,2018-10-09:/writing/from-sky-coordinates-to-pixels-and-back/
+  title: From sky coordinates to pixels (and back)
+  url: https://joseph-long.com/writing/from-sky-coordinates-to-pixels-and-back/
+  fellow:
+    name: Joseph Long
+    year: 2013
+    url: https://joseph-long.com/
+    image: https://joseph-long.com/theme/css/headshot.png
+    rss_url: https://joseph-long.com/feeds/all.atom.xml
+    emoji: "\U0001F52D"
+    description: A mix of astronomy / research computing writing and some computer
+      nonsense
+  published_at: 2018-10-09 00:00
